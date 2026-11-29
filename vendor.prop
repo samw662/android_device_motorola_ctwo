@@ -14,8 +14,8 @@ ro.camera.disableHeicUltraHDR=true
 # Fingerprint
 ro.hardware.fingerprint=goodix
 
-# Stock media profile entry point; the framework applies the codec variant.
-media.settings.xml=/vendor/etc/media_profiles_vendor.xml
+# Installed fallback profile; the framework applies the selected codec variant.
+media.settings.xml=/vendor/etc/media_profiles_cliffs_v0.xml
 
 # Stock SKU variant selection
 import /vendor/etc/motorola/props/sku.${ro.boot.sku_variant}.prop
