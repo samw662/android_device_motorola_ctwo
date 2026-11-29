@@ -11,6 +11,7 @@ fsg.mbn:fsg.img;AB
 hyp.mbn:hyp.img;AB
 keymaster.mbn:keymaster.img;AB
 logo.bin:logo.img;AB
+# The modem image contains image/goodixfp64.mdt and its b00-b08 segments.
 NON-HLOS.bin:modem.img;AB
 prov64.mbn:prov.img;AB
 qupfw.elf:qupfw.img;AB
