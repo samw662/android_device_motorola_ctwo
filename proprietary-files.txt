@@ -98,10 +98,14 @@ vendor/firmware/qm35_fw_pkg.bin
 vendor/firmware/qm35_fw_pkg_prod.bin
 
 # Sensors and touch firmware
+vendor/etc/sensors/als_comp_config.xml
+vendor/etc/sensors/als_comp_tf_csot_c8.config
+vendor/etc/sensors/als_comp_tf_csot_c8_dc_on.config
 vendor/firmware/cps4041.bin
 vendor/firmware/csot_goodix_cfg_group.bin
 vendor/firmware/goodix-csot-gt9916P-2406280d-667e7d57-ctwo.bin
 vendor/lib64/motorola.hardware.sensors-V1-ndk_platform.so
+vendor/lib64/panel_als_comp_filter_ctwo.so
 vendor/lib64/sensors.moto.so
 
 # CTWO stock thermal policy
