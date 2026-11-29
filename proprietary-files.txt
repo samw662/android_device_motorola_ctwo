@@ -1,0 +1,89 @@
+# Motorola edge 50 ultra: stock CTWO_G A171SUVH.42-20-1.
+# Device-specific inventory; shared dependencies belong to sm8635-common.
+
+# Camera sensors, EEPROM, OIS and CTWO tuning
+vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_ov50h_eeprom.so
+vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_s5kjn1_eeprom.so
+vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_s5kjns_eeprom.so
+vendor/lib64/camera/com.mot.eeprom.mot_sem1217s_ov64b_eeprom.so
+vendor/lib64/camera/com.qti.ois.mot_sem1217s.so
+vendor/lib64/camera/com.qti.sensor.mot_ov50h.so
+vendor/lib64/camera/com.qti.sensor.mot_ov64b.so
+vendor/lib64/camera/com.qti.sensor.mot_s5kjn1.so
+vendor/lib64/camera/com.qti.sensor.mot_s5kjns.so
+vendor/lib64/camera/com.qti.sensormodule.mot_ctwo_ov50h_sunny.bin
+vendor/lib64/camera/com.qti.sensormodule.mot_ctwo_ov64b_semco.bin
+vendor/lib64/camera/com.qti.sensormodule.mot_ctwo_s5kjn1_sunny.bin
+vendor/lib64/camera/com.qti.sensormodule.mot_ctwo_s5kjns_qtech.bin
+vendor/lib64/camera/com.qti.tuned.mot_ctwo_ov50h.bin
+vendor/lib64/camera/com.qti.tuned.mot_ctwo_ov64b.bin
+vendor/lib64/camera/com.qti.tuned.mot_ctwo_s5kjn1.bin
+vendor/lib64/camera/com.qti.tuned.mot_ctwo_s5kjns.bin
+
+# Audio calibration
+vendor/etc/acdbdata/cliffs_mtp/MTP_cliffs_acdb_cal.acdb
+vendor/etc/acdbdata/cliffs_mtp/MTP_cliffs_workspaceFileXml.qwsp
+
+# Audio configuration dependencies
+vendor/etc/audio/sku_cliffs/audio_effects.xml
+vendor/etc/audio_ext_spkr.conf
+vendor/etc/audio_policy_volumes.xml
+vendor/etc/bluetooth_qti_audio_policy_configuration.xml
+vendor/etc/default_volume_tables.xml
+
+# Display calibration
+vendor/etc/display/qdcm_calib_data_mipi_mot_vid_csot_1220p_dsc_667_144hz.json
+vendor/etc/display/qdcm_merge_rules_mipi_mot_vid_csot_1220p_dsc_667_144hz.json
+
+# Goodix fingerprint
+vendor/bin/hw/android.hardware.biometrics.fingerprint-service.goodix
+vendor/etc/init/fingerprint-goodix.rc
+vendor/etc/vintf/manifest/vendor.goodix.hardware.biometrics.fingerprint@2.1-service.xml
+vendor/lib64/libgf_hal.so
+vendor/lib64/vendor.goodix.hardware.biometrics.fingerprint@2.1_vendor.so
+
+# NFC and secure element
+vendor/bin/hw/android.hardware.nfc-service-st
+vendor/bin/hw/android.hardware.secure_element-service.qti
+vendor/etc/init/android.hardware.secure_element-service.qti.rc
+vendor/etc/init/nfc-service-st.rc
+vendor/etc/libnfc-hal-st.conf
+vendor/etc/libnfc-nci-st.conf
+vendor/firmware/st21nfc_fw.bin
+vendor/firmware/st21nfc_fw7.bin
+vendor/lib64/libstnfc-auth.so
+vendor/lib64/libstnfc-streset.so
+
+# UWB
+vendor/bin/hw/android.hardware.qorvo.uwb-service
+vendor/bin/init.uwb.sh
+vendor/etc/init/android.hardware.qorvo.uwb-service.rc
+vendor/etc/uwb/configuration.conf
+vendor/etc/uwb/manifest.conf
+vendor/etc/uwb/qorvo_calibration-CE.conf
+vendor/etc/uwb/qorvo_calibration-FCC.conf
+vendor/etc/uwb/qorvo_calibration-JP.conf
+vendor/etc/uwb/qorvo_calibration-RESTRICTED.conf
+vendor/etc/uwb/qorvo_calibration-TW.conf
+vendor/etc/uwb/qorvo_calibration-default.conf
+vendor/etc/uwb/qorvo_calibration.conf
+vendor/etc/uwb/regions.conf
+
+# Sensors and touch firmware
+vendor/firmware/cps4041.bin
+vendor/firmware/csot_goodix_cfg_group.bin
+vendor/firmware/goodix-csot-gt9916P-2406280d-667e7d57-ctwo.bin
+vendor/lib64/motorola.hardware.sensors-V1-ndk_platform.so
+vendor/lib64/sensors.moto.so
+
+# CTWO stock thermal policy
+vendor/etc/thermal-engine-ctwo-camera.conf
+vendor/etc/thermal-engine-ctwo-fact.conf
+vendor/etc/thermal-engine-ctwo-fastc.conf
+vendor/etc/thermal-engine-ctwo-game-perf.conf
+vendor/etc/thermal-engine-ctwo-gb.conf
+vendor/etc/thermal-engine-ctwo-mini.conf
+vendor/etc/thermal-engine-ctwo-perf.conf
+vendor/etc/thermal-engine-ctwo-retin.conf
+vendor/etc/thermal-engine-ctwo-wl.conf
+vendor/etc/thermal-engine-ctwo.conf
