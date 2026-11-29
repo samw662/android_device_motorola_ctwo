@@ -33,6 +33,7 @@ PRODUCT_PACKAGES += init.ctwo.rc
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
     ProductFrameworksResDevice \
+    SettingsResDevice \
     SystemUIResDevice \
     LineageSystemUIResDevice
 
