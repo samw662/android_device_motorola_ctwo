@@ -27,6 +27,10 @@ PRODUCT_SOONG_NAMESPACES += device/motorola/ctwo
 PRODUCT_PACKAGES += sku.uw.prop
 PRODUCT_PACKAGES += hardware.dne.prop hardware.dneu.prop hardware.ne.prop hardware.neu.prop
 
+# UWB is present only on these stock ODM hardware SKUs.
+$(foreach sku,dneu neu,\
+    $(eval PRODUCT_COPY_FILES += frameworks/native/data/etc/android.hardware.uwb.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/android.hardware.uwb.xml))
+
 # Device initialization
 PRODUCT_PACKAGES += init.ctwo.rc
 
