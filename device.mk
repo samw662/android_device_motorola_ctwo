@@ -31,6 +31,11 @@ PRODUCT_PACKAGES += hardware.dne.prop hardware.dneu.prop hardware.ne.prop hardwa
 $(foreach sku,dneu neu,\
     $(eval PRODUCT_COPY_FILES += frameworks/native/data/etc/android.hardware.uwb.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/android.hardware.uwb.xml))
 
+# Stock ST embedded secure element features for each ODM hardware SKU.
+$(foreach sku,dne dneu ne neu,\
+    $(foreach feature,android.hardware.nfc.ese android.hardware.se.omapi.ese,\
+        $(eval PRODUCT_COPY_FILES += frameworks/native/data/etc/$(feature).xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/$(feature).xml)))
+
 # Device initialization
 PRODUCT_PACKAGES += init.ctwo.rc
 
