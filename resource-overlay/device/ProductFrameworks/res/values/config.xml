@@ -4,6 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <integer-array name="non_removable_euicc_slots">
+        <item>1</item>
+    </integer-array>
     <!-- Native portrait pixels: 1220 x 2712; no @dp scaling. -->
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M -56,0 L 56,0 L 56,125 L -56,125 Z</string>
     <dimen name="rounded_corner_radius">24dp</dimen>
