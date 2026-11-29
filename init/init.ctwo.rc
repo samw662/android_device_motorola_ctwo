@@ -3,6 +3,14 @@ on early-boot
     chown system system /dev/goodix_fp
     chmod 0664 /dev/goodix_fp
 
+    # Stock wireless transmit control permissions.
+    chown system system /sys/class/power_supply/wireless/device/tx_mode
+    chmod 0660 /sys/class/power_supply/wireless/device/tx_mode
+
+    # Stock adaptive charging control ownership; retain driver permissions.
+    chown system system /sys/module/qpnp_adaptive_charge/parameters/upper_limit
+    chown system system /sys/module/qpnp_adaptive_charge/parameters/lower_limit
+
 on post-fs-data
     mkdir /data/vendor/gf_data 0770 system system
     mkdir /data/vendor/goodix 0770 system system
