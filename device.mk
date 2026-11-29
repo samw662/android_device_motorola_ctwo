@@ -23,6 +23,9 @@ $(call inherit-product, device/motorola/sm8635-common/common.mk)
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += device/motorola/ctwo
 
+# Verified stock boot SKU variant
+PRODUCT_PACKAGES += sku.uw.prop
+
 # Device resource overlays
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
