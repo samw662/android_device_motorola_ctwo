@@ -22,6 +22,7 @@ BOARD_DTBOIMG_PARTITION_SIZE := 25165824
 BOARD_RECOVERYIMAGE_PARTITION_SIZE := 134217728
 
 # Stock boot AVB properties and vendor build metadata (A171SUVH.42-20-1).
+# These stock dates do not establish the security level of a source-built ROM.
 BOOT_SECURITY_PATCH := 2026-10-01
 VENDOR_SECURITY_PATCH := 2026-10-01
 
