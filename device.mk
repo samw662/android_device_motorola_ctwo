@@ -26,6 +26,9 @@ PRODUCT_SOONG_NAMESPACES += device/motorola/ctwo
 # Verified stock boot SKU variant
 PRODUCT_PACKAGES += sku.uw.prop
 
+# Device initialization
+PRODUCT_PACKAGES += init.ctwo.rc
+
 # Device resource overlays
 PRODUCT_PACKAGES += \
     FrameworksResDevice \

@@ -1,0 +1,10 @@
+# Goodix fingerprint device and data directories, as used by stock CTWO.
+on early-boot
+    chown system system /dev/goodix_fp
+    chmod 0664 /dev/goodix_fp
+
+on post-fs-data
+    mkdir /data/vendor/gf_data 0770 system system
+    mkdir /data/vendor/goodix 0770 system system
+    mkdir /data/vendor/goodix/gf_data 0770 system system
+    mkdir /mnt/vendor/persist/goodix 0770 system system
