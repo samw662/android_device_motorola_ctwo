@@ -80,4 +80,9 @@
         <item>251</item>
         <item>255</item>
     </integer-array>
+    <integer-array name="config_udfps_sensor_props">
+        <item>611</item>
+        <item>2066</item>
+        <item>114</item>
+    </integer-array>
 </resources>
