@@ -94,6 +94,8 @@ vendor/etc/uwb/qorvo_calibration-TW.conf
 vendor/etc/uwb/qorvo_calibration-default.conf
 vendor/etc/uwb/qorvo_calibration.conf
 vendor/etc/uwb/regions.conf
+vendor/firmware/qm35_fw_pkg.bin
+vendor/firmware/qm35_fw_pkg_prod.bin
 
 # Sensors and touch firmware
 vendor/firmware/cps4041.bin
