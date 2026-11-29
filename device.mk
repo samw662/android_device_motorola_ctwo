@@ -30,7 +30,8 @@ PRODUCT_PACKAGES += sku.uw.prop
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
     ProductFrameworksResDevice \
-    SystemUIResDevice
+    SystemUIResDevice \
+    LineageSystemUIResDevice
 
 # Audio
 PRODUCT_COPY_FILES += \
