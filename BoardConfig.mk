@@ -10,3 +10,9 @@ include device/motorola/sm8635-common/BoardConfigCommon.mk
 
 # Bootloader identity
 TARGET_BOOTLOADER_BOARD_NAME := ctwo
+
+# Physical partition capacities from the device.
+BOARD_BOOTIMAGE_PARTITION_SIZE := 100663296
+BOARD_INIT_BOOT_IMAGE_PARTITION_SIZE := 8388608
+BOARD_VENDOR_BOOTIMAGE_PARTITION_SIZE := 100663296
+BOARD_DTBOIMG_PARTITION_SIZE := 25165824
