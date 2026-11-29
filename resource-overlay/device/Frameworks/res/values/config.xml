@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <bool name="config_automatic_brightness_available">true</bool>
+    <item name="config_screenBrightnessSettingMinimumFloat" type="dimen" format="float">0.026506964</item>
+    <item name="config_screenBrightnessSettingMaximumFloat" type="dimen" format="float">1.0</item>
+    <item name="config_screenBrightnessSettingDefaultFloat" type="dimen" format="float">0.38188976</item>
+    <item name="config_screenBrightnessDimFloat" type="dimen" format="float">0.026506964</item>
+    <integer name="config_autoBrightnessBrighteningLightDebounce">500</integer>
+    <integer name="config_autoBrightnessDarkeningLightDebounce">500</integer>
+    <integer name="config_defaultRefreshRate">0</integer>
+    <integer name="config_defaultPeakRefreshRate">120</integer>
+    <integer-array name="config_autoBrightnessLevels">
+        <item>2</item>
+        <item>4</item>
+        <item>10</item>
+        <item>20</item>
+        <item>40</item>
+        <item>100</item>
+        <item>325</item>
+        <item>1250</item>
+        <item>3500</item>
+        <item>5000</item>
+        <item>10000</item>
+        <item>20000</item>
+        <item>30000</item>
+        <item>200000</item>
+    </integer-array>
+    <array name="config_autoBrightnessDisplayValuesNits">
+        <item>3</item>
+        <item>7</item>
+        <item>10</item>
+        <item>24</item>
+        <item>64</item>
+        <item>82</item>
+        <item>90</item>
+        <item>105</item>
+        <item>192</item>
+        <item>412</item>
+        <item>500</item>
+        <item>700</item>
+        <item>1000</item>
+        <item>1400</item>
+        <item>1600</item>
+    </array>
+    <array name="config_screenBrightnessNits">
+        <item>3</item>
+        <item>7</item>
+        <item>10</item>
+        <item>24</item>
+        <item>64</item>
+        <item>82</item>
+        <item>90</item>
+        <item>105</item>
+        <item>192</item>
+        <item>412</item>
+        <item>500</item>
+        <item>700</item>
+        <item>1000</item>
+        <item>1400</item>
+        <item>1600</item>
+    </array>
+    <integer-array name="config_screenBrightnessBacklight">
+        <item>7</item>
+        <item>27</item>
+        <item>34</item>
+        <item>53</item>
+        <item>85</item>
+        <item>95</item>
+        <item>100</item>
+        <item>107</item>
+        <item>142</item>
+        <item>198</item>
+        <item>221</item>
+        <item>227</item>
+        <item>238</item>
+        <item>251</item>
+        <item>255</item>
+    </integer-array>
+</resources>

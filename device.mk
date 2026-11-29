@@ -19,4 +19,5 @@ PRODUCT_SOONG_NAMESPACES += device/motorola/ctwo
 
 # Device resource overlays
 PRODUCT_PACKAGES += \
+    FrameworksResDevice \
     ProductFrameworksResDevice
