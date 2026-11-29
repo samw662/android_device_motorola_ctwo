@@ -12,6 +12,7 @@ on early-boot
     chown system system /sys/module/qpnp_adaptive_charge/parameters/lower_limit
 
 on post-fs-data
+    mkdir /mnt/vendor/persist/uwb 0775 vendor_tcmd uwb
     mkdir /data/vendor/gf_data 0770 system system
     mkdir /data/vendor/goodix 0770 system system
     mkdir /data/vendor/goodix/gf_data 0770 system system
