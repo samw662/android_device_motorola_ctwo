@@ -29,7 +29,8 @@ PRODUCT_PACKAGES += sku.uw.prop
 # Device resource overlays
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
-    ProductFrameworksResDevice
+    ProductFrameworksResDevice \
+    SystemUIResDevice
 
 # Audio
 PRODUCT_COPY_FILES += \
