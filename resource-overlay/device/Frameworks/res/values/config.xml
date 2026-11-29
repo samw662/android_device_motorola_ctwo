@@ -7,6 +7,8 @@
     <!-- Stock stable display metrics; independent of native panel resolution. -->
     <integer name="config_stableDeviceDisplayWidth">1080</integer>
     <integer name="config_stableDeviceDisplayHeight">2400</integer>
+    <!-- The stock sensor HAL exposes a wake-up proximity sensor. -->
+    <bool name="config_suspendWhenScreenOffDueToProximity">true</bool>
     <bool name="config_automatic_brightness_available">true</bool>
     <item name="config_screenBrightnessSettingMinimumFloat" type="dimen" format="float">0.026506964</item>
     <item name="config_screenBrightnessSettingMaximumFloat" type="dimen" format="float">1.0</item>
