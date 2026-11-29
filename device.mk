@@ -21,3 +21,10 @@ PRODUCT_SOONG_NAMESPACES += device/motorola/ctwo
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
     ProductFrameworksResDevice
+
+# Audio
+PRODUCT_COPY_FILES += \
+    device/motorola/ctwo/configs/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_cliffs/audio_policy_configuration.xml \
+    device/motorola/ctwo/configs/audio/mixer_paths_cliffs_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_cliffs/mixer_paths_cliffs_mtp.xml \
+    device/motorola/ctwo/configs/audio/resourcemanager_cliffs_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_cliffs/resourcemanager_cliffs_mtp.xml \
+    device/motorola/ctwo/configs/audio/microphone_characteristics.xml:$(TARGET_COPY_OUT_VENDOR)/etc/microphone_characteristics.xml
