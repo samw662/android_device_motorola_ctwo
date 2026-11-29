@@ -30,7 +30,8 @@ on post-fs-data
 on property:ro.vendor.hw.nfc=ese_st && property:persist.vendor.radio.multisim.config=*
     start vendor.stflashtool
 
-service vendor.stflashtool /vendor/bin/STFlashTool -c /vendor/etc/st21nfc_conf.txt -P vendor.nfc.fw_status
+# This stock dummy ignores -c; the HAL reads libnfc-hal-st.conf instead.
+service vendor.stflashtool /vendor/bin/STFlashTool -P vendor.nfc.fw_status
     user nfc
     group nfc
     oneshot
