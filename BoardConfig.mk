@@ -26,3 +26,10 @@ BOARD_MOT_DP_GROUP_PARTITION_LIST := product system system_dlkm system_ext vendo
 # Device properties
 TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
+
+# Stock ODM hardware SKU variants
+ODM_MANIFEST_SKUS += dne dneu ne neu
+ODM_MANIFEST_DNE_FILES += $(DEVICE_PATH)/vintf/manifest_dne.xml
+ODM_MANIFEST_DNEU_FILES += $(DEVICE_PATH)/vintf/manifest_dneu.xml
+ODM_MANIFEST_NE_FILES += $(DEVICE_PATH)/vintf/manifest_ne.xml
+ODM_MANIFEST_NEU_FILES += $(DEVICE_PATH)/vintf/manifest_neu.xml
