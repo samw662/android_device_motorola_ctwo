@@ -18,6 +18,16 @@
     <integer name="config_autoBrightnessDarkeningLightDebounce">500</integer>
     <integer name="config_defaultRefreshRate">0</integer>
     <integer name="config_defaultPeakRefreshRate">120</integer>
+    <!-- Stock low-brightness refresh switching zone (backlight / ambient lux). -->
+    <integer name="config_defaultRefreshRateInZone">90</integer>
+    <integer-array name="config_brightnessThresholdsOfPeakRefreshRate">
+        <item>68</item>
+        <item>82</item>
+    </integer-array>
+    <integer-array name="config_ambientThresholdsOfPeakRefreshRate">
+        <item>-1</item>
+        <item>70</item>
+    </integer-array>
     <integer-array name="config_autoBrightnessLevels">
         <item>2</item>
         <item>4</item>
