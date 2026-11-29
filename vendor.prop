@@ -1,0 +1,15 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Audio
+persist.vendor.audio.voicecall.speaker.stereo=true
+
+# Camera
+persist.vendor.camera.physical.num=6
+ro.camera.enableCamera1MaxZsl=1
+ro.camera.disableHeicUltraHDR=true
+
+# Fingerprint
+ro.hardware.fingerprint=goodix
