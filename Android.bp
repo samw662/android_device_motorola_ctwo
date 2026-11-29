@@ -4,4 +4,9 @@
 //
 
 soong_namespace {
+    imports: [
+        "device/motorola/sm8635-common",
+        "hardware/motorola",
+        "vendor/motorola/ctwo",
+    ],
 }
