@@ -32,6 +32,14 @@ vendor/etc/camera/mot_engine_config.bin
 vendor/etc/camera/vidhance_calibration
 vendor/lib64/camera/components/com.mot.node.c2d.so
 
+# Cliffs multimedia variants selected by the Qualcomm media initializer
+vendor/etc/media_codecs_cliffs_v0.xml
+vendor/etc/media_codecs_cliffs_v1.xml
+vendor/etc/media_codecs_performance_cliffs_v0.xml
+vendor/etc/media_codecs_performance_cliffs_v1.xml
+vendor/etc/media_profiles_cliffs_v0.xml
+vendor/etc/media_profiles_cliffs_v1.xml
+
 # Audio calibration
 vendor/etc/acdbdata/cliffs_mtp/MTP_cliffs_acdb_cal.acdb
 vendor/etc/acdbdata/cliffs_mtp/MTP_cliffs_workspaceFileXml.qwsp
