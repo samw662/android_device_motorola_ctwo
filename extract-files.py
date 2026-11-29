@@ -19,6 +19,7 @@ module = ExtractUtilsModule(
     namespace_imports=namespace_imports,
     extract_fns={r'(bootloader|radio)\.img': extract_star_firmware},
     add_firmware_proprietary_file=True,
+    add_generated_carriersettings=True,
 )
 
 if __name__ == '__main__':
