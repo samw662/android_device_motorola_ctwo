@@ -48,3 +48,6 @@ PRODUCT_COPY_FILES += \
 # Goodix fingerprint touch events
 PRODUCT_COPY_FILES += \
     device/motorola/ctwo/keylayout/goodix_ts.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/goodix_ts.kl
+
+# Generated proprietary files
+$(call inherit-product, vendor/motorola/ctwo/ctwo-vendor.mk)

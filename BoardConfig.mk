@@ -33,3 +33,6 @@ ODM_MANIFEST_DNE_FILES += $(DEVICE_PATH)/vintf/manifest_dne.xml
 ODM_MANIFEST_DNEU_FILES += $(DEVICE_PATH)/vintf/manifest_dneu.xml
 ODM_MANIFEST_NE_FILES += $(DEVICE_PATH)/vintf/manifest_ne.xml
 ODM_MANIFEST_NEU_FILES += $(DEVICE_PATH)/vintf/manifest_neu.xml
+
+# Generated vendor board configuration
+include vendor/motorola/ctwo/BoardConfigVendor.mk
