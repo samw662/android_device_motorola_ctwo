@@ -59,6 +59,7 @@ vendor/etc/display/qdcm_merge_rules_mipi_mot_vid_csot_1220p_dsc_667_144hz.json
 vendor/bin/hw/android.hardware.biometrics.fingerprint-service.goodix
 vendor/etc/init/fingerprint-goodix.rc
 vendor/etc/vintf/manifest/vendor.goodix.hardware.biometrics.fingerprint@2.1-service.xml
+vendor/lib64/hw/fingerprint.goodix.pineapple.so
 vendor/lib64/libgf_hal.so
 vendor/lib64/vendor.goodix.hardware.biometrics.fingerprint@2.1_vendor.so
 
