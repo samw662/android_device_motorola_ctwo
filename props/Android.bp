@@ -9,3 +9,31 @@ prebuilt_etc {
     sub_dir: "motorola/props",
     vendor: true,
 }
+
+prebuilt_etc {
+    name: "hardware.dne.prop",
+    src: "hardware.dne.prop",
+    sub_dir: "motorola/props",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "hardware.dneu.prop",
+    src: "hardware.dneu.prop",
+    sub_dir: "motorola/props",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "hardware.ne.prop",
+    src: "hardware.ne.prop",
+    sub_dir: "motorola/props",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "hardware.neu.prop",
+    src: "hardware.neu.prop",
+    sub_dir: "motorola/props",
+    vendor: true,
+}

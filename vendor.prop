@@ -19,3 +19,4 @@ media.settings.xml=/vendor/etc/media_profiles_vendor.xml
 
 # Stock SKU variant selection
 import /vendor/etc/motorola/props/sku.${ro.boot.sku_variant}.prop
+import /vendor/etc/motorola/props/hardware.${ro.boot.product.hardware.sku}.prop

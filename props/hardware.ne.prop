@@ -1,0 +1,5 @@
+# Stock CTWO hardware mapping from vendor/etc/vhw.xml.
+ro.vendor.hw.nfc=ese_st
+ro.vendor.hw.dualsim=false
+ro.vendor.hw.barometer=false
+ro.vendor.hw.uwb=false
