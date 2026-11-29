@@ -3,6 +3,12 @@ on early-boot
     chown system system /dev/goodix_fp
     chmod 0664 /dev/goodix_fp
 
+    # ST NFC controller and embedded secure element nodes.
+    chown nfc nfc /dev/st21nfc
+    chmod 0660 /dev/st21nfc
+    chown secure_element secure_element /dev/st54spi
+    chmod 0660 /dev/st54spi
+
     # Stock wireless transmit control permissions.
     chown system system /sys/class/power_supply/wireless/device/tx_mode
     chmod 0660 /sys/class/power_supply/wireless/device/tx_mode
@@ -12,8 +18,20 @@ on early-boot
     chown system system /sys/module/qpnp_adaptive_charge/parameters/lower_limit
 
 on post-fs-data
+    mkdir /data/vendor/nfc 0770 nfc nfc
     mkdir /mnt/vendor/persist/uwb 0775 vendor_tcmd uwb
     mkdir /data/vendor/gf_data 0770 system system
     mkdir /data/vendor/goodix 0770 system system
     mkdir /data/vendor/goodix/gf_data 0770 system system
     mkdir /mnt/vendor/persist/goodix 0770 system system
+
+# Stock STFlashTool is a dummy that signals the NFC service to start;
+# the HAL manages any firmware update using the stock ST54L configuration.
+on property:ro.vendor.hw.nfc=ese_st && property:persist.vendor.radio.multisim.config=*
+    start vendor.stflashtool
+
+service vendor.stflashtool /vendor/bin/STFlashTool -c /vendor/etc/st21nfc_conf.txt -P vendor.nfc.fw_status
+    user nfc
+    group nfc
+    oneshot
+    disabled
