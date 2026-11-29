@@ -64,6 +64,7 @@ vendor/lib64/libgf_hal.so
 vendor/lib64/vendor.goodix.hardware.biometrics.fingerprint@2.1_vendor.so
 
 # NFC and secure element
+vendor/bin/STFlashTool
 vendor/bin/hw/android.hardware.nfc-service-st
 vendor/bin/hw/android.hardware.secure_element-service.qti
 vendor/etc/init/android.hardware.secure_element-service.qti.rc
@@ -74,6 +75,7 @@ vendor/firmware/st21nfc_fw.bin
 vendor/firmware/st21nfc_fw7.bin
 vendor/lib64/libstnfc-auth.so
 vendor/lib64/libstnfc-streset.so
+vendor/lib64/nfc_nci.st21nfc.st.so
 
 # UWB
 vendor/bin/hw/android.hardware.qorvo.uwb-service
