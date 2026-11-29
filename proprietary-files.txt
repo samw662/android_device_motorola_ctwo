@@ -71,8 +71,11 @@ vendor/etc/init/android.hardware.secure_element-service.qti.rc
 vendor/etc/init/nfc-service-st.rc
 vendor/etc/libnfc-hal-st.conf
 vendor/etc/libnfc-nci-st.conf
+vendor/etc/st54l_conf_ds.txt
+vendor/etc/st54l_conf_ss.txt
 vendor/firmware/st21nfc_fw.bin
 vendor/firmware/st21nfc_fw7.bin
+vendor/firmware/st54l_fw.bin
 vendor/lib64/libstnfc-auth.so
 vendor/lib64/libstnfc-streset.so
 vendor/lib64/nfc_nci.st21nfc.st.so
