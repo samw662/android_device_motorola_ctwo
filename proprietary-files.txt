@@ -44,6 +44,8 @@ vendor/firmware/mot_sem1217s.prog
 vendor/lib64/camera/arcsoft_dc_calibration_u.bin
 
 # Cliffs multimedia variants selected by the Qualcomm media initializer
+vendor/etc/media_cliffs_v0/video_system_specs.json
+vendor/etc/media_cliffs_v1/video_system_specs.json
 vendor/etc/media_codecs_cliffs_v0.xml
 vendor/etc/media_codecs_cliffs_v1.xml
 vendor/etc/media_codecs_performance_cliffs_v0.xml
