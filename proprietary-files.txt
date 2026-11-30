@@ -32,6 +32,17 @@ vendor/etc/camera/mot_engine_config.bin
 vendor/etc/camera/vidhance_calibration
 vendor/lib64/camera/components/com.mot.node.c2d.so
 
+# Additional CTWO camera tuning, stabilization and OIS data
+vendor/etc/bstconfig/bstai_hdr
+vendor/etc/bstconfig/hdrcfg.cfg
+vendor/etc/camera/anc_1080p.bin
+vendor/etc/camera/anc_4k.bin
+vendor/etc/camera/svq_cache
+vendor/etc/camera/vidhance.lic
+vendor/etc/tetras/portrait_repair_composite.model
+vendor/firmware/mot_sem1217s.prog
+vendor/lib64/camera/arcsoft_dc_calibration_u.bin
+
 # Cliffs multimedia variants selected by the Qualcomm media initializer
 vendor/etc/media_codecs_cliffs_v0.xml
 vendor/etc/media_codecs_cliffs_v1.xml
