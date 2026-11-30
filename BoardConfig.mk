@@ -8,6 +8,8 @@ DEVICE_PATH := device/motorola/ctwo
 # Inherit from motorola sm8635-common
 include device/motorola/sm8635-common/BoardConfigCommon.mk
 
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
 # Bootloader identity
 TARGET_BOOTLOADER_BOARD_NAME := ctwo
 

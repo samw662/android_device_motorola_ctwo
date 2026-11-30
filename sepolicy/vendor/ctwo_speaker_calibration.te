@@ -1,0 +1,14 @@
+type ctwo_speaker_calibration, domain;
+type ctwo_speaker_calibration_exec, exec_type, vendor_file_type, file_type;
+
+# Preserve the type stored on CTWO's factory persist directory.
+type persist_factory_file, file_type, vendor_persist_type;
+
+init_daemon_domain(ctwo_speaker_calibration)
+
+allow ctwo_speaker_calibration { mnt_vendor_file vendor_persist_file persist_factory_file }:dir search;
+allow ctwo_speaker_calibration vendor_persist_audio_file:dir search;
+allow ctwo_speaker_calibration vendor_persist_audio_file:file { getattr open read };
+allow ctwo_speaker_calibration vendor_data_file:dir search;
+allow ctwo_speaker_calibration vendor_audio_data_file:dir { add_name open read remove_name search write };
+allow ctwo_speaker_calibration vendor_audio_data_file:file { create getattr open rename setattr unlink write };

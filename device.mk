@@ -48,6 +48,8 @@ PRODUCT_PACKAGES += \
     LineageSystemUIResDevice
 
 # Audio
+PRODUCT_PACKAGES += ctwo_speaker_calibration
+
 PRODUCT_COPY_FILES += \
     device/motorola/ctwo/configs/audio/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_cliffs/audio_effects.xml \
     device/motorola/ctwo/configs/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_cliffs/audio_policy_configuration.xml \

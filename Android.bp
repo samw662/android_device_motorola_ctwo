@@ -10,3 +10,11 @@ soong_namespace {
         "vendor/motorola/ctwo",
     ],
 }
+
+cc_binary {
+    name: "ctwo_speaker_calibration",
+    vendor: true,
+    srcs: ["audio/speaker_calibration.cpp"],
+    shared_libs: ["libbase", "liblog"],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+}

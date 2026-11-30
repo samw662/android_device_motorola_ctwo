@@ -25,6 +25,17 @@ on post-fs-data
     mkdir /data/vendor/goodix/gf_data 0770 system system
     mkdir /mnt/vendor/persist/goodix 0770 system system
 
+# The shared post-fs-data action creates /data/vendor/audio. The audio HAL
+# starts with class hal at boot, after this synchronous action.
+on zygote-start
+    exec_start vendor.ctwo-speaker-calibration
+
+service vendor.ctwo-speaker-calibration /vendor/bin/ctwo_speaker_calibration
+    user audio
+    group audio
+    disabled
+    oneshot
+
 # Stock STFlashTool is a dummy that signals the NFC service to start;
 # the HAL manages any firmware update using the stock ST54L configuration.
 on property:ro.vendor.hw.nfc=ese_st && property:persist.vendor.radio.multisim.config=*
