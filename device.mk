@@ -67,5 +67,9 @@ $(foreach feature,concurrent flash-autofocus front full raw,\
 PRODUCT_COPY_FILES += \
     device/motorola/ctwo/keylayout/goodix_ts.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/goodix_ts.kl
 
+# Dolby Vision decoder capabilities for Cliffs.
+PRODUCT_COPY_FILES += \
+    device/motorola/ctwo/configs/media_codecs_c2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_c2.xml
+
 # Generated proprietary files
 $(call inherit-product, vendor/motorola/ctwo/ctwo-vendor.mk)

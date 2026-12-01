@@ -53,6 +53,11 @@ vendor/etc/media_codecs_performance_cliffs_v1.xml
 vendor/etc/media_profiles_cliffs_v0.xml
 vendor/etc/media_profiles_cliffs_v1.xml
 
+# CTWO Dolby Vision decoder and display tone mapping configuration
+vendor/etc/dolby_vision.cfg
+vendor/etc/hdr_tm_config.xml
+vendor/etc/media_codecs_c2_dolby_vision.xml
+
 # Audio calibration
 vendor/etc/acdbdata/cliffs_mtp/MTP_cliffs_acdb_cal.acdb
 vendor/etc/acdbdata/cliffs_mtp/MTP_cliffs_workspaceFileXml.qwsp
