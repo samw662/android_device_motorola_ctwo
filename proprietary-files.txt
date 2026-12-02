@@ -197,3 +197,8 @@ product/overlay/EuiccPartnerAppSwitchableOverlayCtwo.apk
 product/etc/default-permissions/default-permissions-com.google.android.euicc.xml
 product/etc/permissions/privapp-permissions-com.google.android.euicc.xml
 product/etc/permissions/privapp-permissions-com.oem.euiccpartnerapp.xml
+
+# Stock Wi-Fi Calling activation and emergency-address UI.
+product/priv-app/WfcActivation/WfcActivation.apk;PRESIGNED
+product/etc/permissions/privapp-permissions-com.google.android.wfcactivation.xml
+product/etc/sysconfig/sysconfig-com.google.android.wfcactivation.xml

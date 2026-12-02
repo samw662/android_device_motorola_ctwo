@@ -4,15 +4,32 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from functools import partial
+from pathlib import Path
+import sys
+
 from extract_utils.extract_star import extract_star_firmware
 from extract_utils.fixups_blob import blob_fixup
 from extract_utils.main import ExtractUtils, ExtractUtilsModule
+from extract_utils.tools import carriersettings_extractor_path
+from extract_utils.utils import run_cmd
 
 namespace_imports = [
     'device/motorola/sm8635-common',
     'hardware/motorola',
     'vendor/motorola/sm8635-common',
 ]
+
+
+def generate_carrier_settings(input_dir, output_dir, _ctx):
+    output_dir.mkdir(parents=True, exist_ok=True)
+    run_cmd([
+        sys.executable,
+        str(Path(__file__).with_name('extract-ims-carriersettings.py')),
+        carriersettings_extractor_path,
+        '-i', str(input_dir),
+        '-v', str(output_dir),
+    ])
 
 module = ExtractUtilsModule(
     'ctwo',
@@ -28,8 +45,15 @@ module = ExtractUtilsModule(
     },
     extract_fns={r'(bootloader|radio)\.img': extract_star_firmware},
     add_firmware_proprietary_file=True,
-    add_generated_carriersettings=True,
 )
+
+carrier_settings = module.add_generated_carriersettings_file()
+module.add_rro_package('CarrierConfigOverlay', 'com.android.carrierconfig', carrier_settings.partition)
+module.add_postprocess_fn(partial(
+    generate_carrier_settings,
+    Path(module.proprietary_file_vendor_path(carrier_settings), 'product', 'etc', 'CarrierSettings'),
+    Path(module.vendor_rro_path, 'CarrierConfigOverlay', 'res', 'xml'),
+))
 
 if __name__ == '__main__':
     ExtractUtils.device_with_common(module, 'sm8635-common', module.vendor).run()
