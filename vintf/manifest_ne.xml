@@ -52,7 +52,7 @@
     </hal>
     <hal format="aidl" override="true">
         <name>vendor.qti.hardware.radio.ims</name>
-        <version>12</version>
+        <version>15</version>
         <fqname>IImsRadio/imsradio0</fqname>
     </hal>
     <hal format="aidl" override="true">

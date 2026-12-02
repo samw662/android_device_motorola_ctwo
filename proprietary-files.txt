@@ -137,6 +137,12 @@ vendor/etc/st54l_conf_ss.txt
 vendor/firmware/st21nfc_fw.bin
 vendor/firmware/st21nfc_fw7.bin
 vendor/firmware/st54l_fw.bin
+vendor/lib64/hw/libEseUtils.so
+vendor/lib64/libGPQeSE.so
+vendor/lib64/libGPTEE_vendor.so
+vendor/lib64/libextra-thales.so
+vendor/lib64/libnativecospatchkernel-thales.so
+vendor/lib64/libnativecosupdateapi-thales.so
 vendor/lib64/libstnfc-auth.so
 vendor/lib64/libstnfc-streset.so
 vendor/lib64/nfc_nci.st21nfc.st.so
@@ -180,3 +186,14 @@ vendor/etc/thermal-engine-ctwo-perf.conf
 vendor/etc/thermal-engine-ctwo-retin.conf
 vendor/etc/thermal-engine-ctwo-wl.conf
 vendor/etc/thermal-engine-ctwo.conf
+
+# CTWO modem RF cutback configuration.
+vendor/etc/motorola/mdmctbk/ctbk_cfg.xml
+
+# Stock eSIM local profile assistant and Motorola customization.
+product/priv-app/EuiccGoogle/EuiccGoogle.apk;PRESIGNED
+product/priv-app/EuiccPartnerApp/EuiccPartnerApp.apk
+product/overlay/EuiccPartnerAppSwitchableOverlayCtwo.apk
+product/etc/default-permissions/default-permissions-com.google.android.euicc.xml
+product/etc/permissions/privapp-permissions-com.google.android.euicc.xml
+product/etc/permissions/privapp-permissions-com.oem.euiccpartnerapp.xml
