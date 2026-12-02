@@ -12,3 +12,10 @@ import /product/etc/motorola/props/sku.${ro.boot.sku_variant}.prop
 # Stock Radio network mode for both logical slots.
 ro.telephony.default_network=26,26
 ro.telephony.call_ring.multiple=false
+
+# Stock IWLAN transport selection and IMS media timing.
+persist.vendor.data.iwlan.enable=true
+persist.vendor.sys.cnd.iwlan=1
+persist.vendor.ims.playout_delay=50
+persist.vendor.ims.cam_sensor_delay=20
+persist.vendor.ims.display_delay=40
