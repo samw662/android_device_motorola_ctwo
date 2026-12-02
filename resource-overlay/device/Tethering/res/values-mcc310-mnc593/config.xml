@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="config_mobile_hotspot_provision_app" translatable="false">
+        <item>com.motorola.entitlement</item>
+        <item>com.motorola.entitlement.EntitlementDialogActivity</item>
+    </string-array>
+    <string name="config_mobile_hotspot_provision_app_no_ui" translatable="false">com.motorola.entitlement.SILENT_ENTITLEMENT_CHECK</string>
+    <string name="config_mobile_hotspot_provision_response" translatable="false">com.motorola.entitlement.SILENT_ENTITLEMENT_CHECK_RESULT</string>
+</resources>

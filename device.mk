@@ -55,10 +55,20 @@ PRODUCT_COPY_FILES += \
 # Device initialization
 PRODUCT_PACKAGES += init.ctwo.rc init.ctwo.euicc.sh
 
+# USB tethering uses Qualcomm GSI RNDIS and kernel NCM.
+PRODUCT_PACKAGES += \
+    android.hardware.usb-service.qti \
+    android.hardware.usb.gadget-service.qti
+
+PRODUCT_COPY_FILES += \
+    device/motorola/ctwo/init/init.ctwo.usb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.ctwo.usb.rc \
+    device/motorola/ctwo/configs/usb/usb_compositions.conf:$(TARGET_COPY_OUT_VENDOR)/etc/usb_compositions.conf
+
 # Device resource overlays
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
     ProductFrameworksResDevice \
+    CtwoTetheringOverlay \
     SettingsResDevice \
     SystemUIResDevice \
     LineageSystemUIResDevice

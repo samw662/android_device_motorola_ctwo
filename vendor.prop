@@ -27,3 +27,16 @@ persist.vendor.radio.apm_sim_not_pwdn=1
 
 # The stock CND Data Factory gates ODM-side service creation on this bit.
 ro.vendor.qti.va_odm.support=1
+
+# Stock Qualcomm RMNET transport mode.
+persist.vendor.data.mode=concurrent
+
+# CTWO device controller and GSI RNDIS function.
+vendor.usb.controller=a600000.dwc3
+vendor.usb.rndis.func.name=gsi
+
+# Stock vendor DPM owns data policy on CTWO.
+persist.vendor.dpm.feature=0
+persist.vendor.dpm.vndr.feature=11
+persist.vendor.dpm.vndr.halservice.enable=1
+persist.vendor.dpm.vndr.idletimer.mode=default

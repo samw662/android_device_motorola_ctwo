@@ -202,3 +202,8 @@ product/etc/permissions/privapp-permissions-com.oem.euiccpartnerapp.xml
 product/priv-app/WfcActivation/WfcActivation.apk;PRESIGNED
 product/etc/permissions/privapp-permissions-com.google.android.wfcactivation.xml
 product/etc/sysconfig/sysconfig-com.google.android.wfcactivation.xml
+
+# Stock carrier provisioning for tethering.
+product/priv-app/Entitlement/Entitlement.apk;PRESIGNED
+product/etc/permissions/privapp-permissions-com.motorola.entitlement.xml
+product/etc/sysconfig/com.motorola.entitlement.powersave.xml
