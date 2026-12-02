@@ -9,3 +9,9 @@ prebuilt_etc {
     sub_dir: "init",
     vendor: true,
 }
+
+sh_binary {
+    name: "init.ctwo.euicc.sh",
+    src: "init.ctwo.euicc.sh",
+    vendor: true,
+}

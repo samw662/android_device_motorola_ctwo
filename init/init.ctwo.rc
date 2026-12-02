@@ -47,3 +47,28 @@ service vendor.stflashtool /vendor/bin/STFlashTool -P vendor.nfc.fw_status
     group nfc
     oneshot
     disabled
+
+# Load the factory capability after vendor modules and before Zygote starts.
+on post-fs-data
+    exec_start vendor.ctwo-euicc
+    mount none /vendor/etc/ctwo-euicc/${ro.vendor.hw.esim}-${ro.mot.MepEnabled:-false} /odm/etc/sysconfig/sku_${ro.boot.product.hardware.sku} bind
+
+service vendor.ctwo-euicc /vendor/bin/init.ctwo.euicc.sh
+    class core
+    user root
+    group root
+    disabled
+    oneshot
+
+# Start Radio after modem firmware mounts and persistent Radio state are ready.
+# Second-stage init exports the bootloader's ro.boot.baseband as ro.baseband.
+on property:ro.vendor.ril.mbn_copy_completed=1 && property:ro.baseband=msm && property:ro.vendor.hw.dualsim=true
+    setprop persist.radio.multisim.config dsds
+    setprop persist.vendor.radio.multisim.config dsds
+    start vendor.qcrild
+    start vendor.qcrild2
+
+on property:ro.vendor.ril.mbn_copy_completed=1 && property:ro.baseband=msm && property:ro.vendor.hw.dualsim=false
+    setprop persist.radio.multisim.config ""
+    setprop persist.vendor.radio.multisim.config ""
+    start vendor.qcrild

@@ -36,8 +36,24 @@ $(foreach sku,dne dneu ne neu,\
     $(foreach feature,android.hardware.nfc.ese android.hardware.se.omapi.ese,\
         $(eval PRODUCT_COPY_FILES += frameworks/native/data/etc/$(feature).xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/$(feature).xml)))
 
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.se.omapi.uicc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.se.omapi.uicc.xml
+
+# The ODM SKU directory is only the mount point for the selected feature XML.
+# Actual eUICC support comes from the factory UTAG, independent of the ODM SKU.
+$(foreach sku,dne dneu ne neu,\
+    $(eval PRODUCT_COPY_FILES += \
+        device/motorola/ctwo/configs/euicc/empty.xml:$(TARGET_COPY_OUT_ODM)/etc/sysconfig/sku_$(sku)/ctwo-euicc.xml))
+
+PRODUCT_COPY_FILES += \
+    device/motorola/ctwo/configs/euicc/empty.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ctwo-euicc/false-false/ctwo-euicc.xml \
+    device/motorola/ctwo/configs/euicc/empty.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ctwo-euicc/false-true/ctwo-euicc.xml \
+    frameworks/native/data/etc/android.hardware.telephony.euicc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ctwo-euicc/true-false/ctwo-euicc.xml \
+    frameworks/native/data/etc/android.hardware.telephony.euicc.mep.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ctwo-euicc/true-true/ctwo-euicc.xml \
+    device/motorola/ctwo/props/product-sku.uw.prop:$(TARGET_COPY_OUT_PRODUCT)/etc/motorola/props/sku.uw.prop
+
 # Device initialization
-PRODUCT_PACKAGES += init.ctwo.rc
+PRODUCT_PACKAGES += init.ctwo.rc init.ctwo.euicc.sh
 
 # Device resource overlays
 PRODUCT_PACKAGES += \

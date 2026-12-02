@@ -7,3 +7,8 @@
 esim.enable_esim_system_ui_by_default=true
 masterclear.allow_retain_esim_profiles_after_fdr=true
 ro.telephony.esim_slot_id=1
+import /product/etc/motorola/props/sku.${ro.boot.sku_variant}.prop
+
+# Stock Radio network mode for both logical slots.
+ro.telephony.default_network=26,26
+ro.telephony.call_ring.multiple=false
