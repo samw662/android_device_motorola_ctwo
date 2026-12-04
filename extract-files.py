@@ -37,6 +37,32 @@ module = ExtractUtilsModule(
     namespace_imports=namespace_imports,
     blob_fixups={
         (
+            'vendor/bin/hw/android.hardware.security.keymint-service.strongbox-thales',
+            'vendor/lib64/libjc_keymint-thales.so',
+        ): blob_fixup().replace_needed(
+            'lib_android_keymaster_keymint_utils.so',
+            'lib_android_keymaster_keymint_utils_V3.so',
+        ),
+        'vendor/etc/init/android.hardware.security.keymint-service.strongbox-thales.rc':
+            blob_fixup()
+            .regex_replace(
+                r'(?m)^on init && property:ro\.vendor\.hw\.felica=false\n'
+                r'    start vendor\.keymint-strongbox\n\n',
+                '',
+            )
+            .regex_replace(
+                r'(?m)^(on property:vendor\.ese\.client\.restart=1'
+                r'|on property:vendor\.tcmd\.ese\.strongbox\.disable=0'
+                r' && property:ro\.bootmode=mot-factory)$',
+                r'\1 && property:ro.vendor.ctwo.thales.active=true',
+            ),
+        'vendor/etc/init/android.hardware.weaver-service.thales.rc': blob_fixup()
+            .regex_replace(
+                r'(?m)^on init && property:ro\.vendor\.hw\.felica=false\n'
+                r'    start weaver_hal_service\n?',
+                '',
+            ),
+        (
             'vendor/etc/media_codecs_cliffs_v0.xml',
             'vendor/etc/media_codecs_cliffs_v1.xml',
         ): blob_fixup().regex_replace(

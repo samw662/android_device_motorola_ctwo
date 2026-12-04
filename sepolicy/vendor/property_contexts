@@ -1,0 +1,7 @@
+ctl.start$vendor.keymint-strongbox u:object_r:vendor_ctwo_strongbox_start_prop:s0 exact string
+persist.vendor.keymint.applet u:object_r:vendor_ctwo_keymint_applet_prop:s0 exact string
+vendor.ese.keymint_ver u:object_r:vendor_ctwo_keymint_version_prop:s0 exact string
+ctl.start$weaver_hal_service u:object_r:vendor_ctwo_strongbox_start_prop:s0 exact string
+persist.vendor.ese.weaver.read u:object_r:vendor_ctwo_weaver_prop:s0 exact string
+persist.vendor.ese.weaver.getConfig u:object_r:vendor_ctwo_weaver_prop:s0 exact string
+ro.vendor.ctwo.thales.active u:object_r:vendor_ctwo_strongbox_start_prop:s0 exact bool

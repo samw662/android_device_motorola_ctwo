@@ -1,0 +1,3 @@
+# The platform can serve OMAPI from its native daemon instead of SecureElement.
+binder_call(vendor_hal_keymint_strongbox, omapi)
+binder_call(vendor_hal_weaver_default, omapi)

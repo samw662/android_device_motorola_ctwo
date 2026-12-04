@@ -38,6 +38,12 @@ BOARD_MOT_DP_GROUP_PARTITION_LIST := product system system_dlkm system_ext vendo
 TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
+ifneq ($(RELEASE_NATIVE_OMAPI),true)
+DEVICE_FRAMEWORK_MANIFEST_FILE += packages/apps/SecureElement/secure_element-service.xml
+endif
+
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/vintf/nfc_security_manifest.xml
+
 # Stock ODM hardware SKU variants
 ODM_MANIFEST_SKUS += dne dneu ne neu
 ODM_MANIFEST_DNE_FILES += $(DEVICE_PATH)/vintf/manifest_dne.xml

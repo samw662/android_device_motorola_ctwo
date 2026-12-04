@@ -6,8 +6,6 @@ on early-boot
     # ST NFC controller and embedded secure element nodes.
     chown nfc nfc /dev/st21nfc
     chmod 0660 /dev/st21nfc
-    chown secure_element secure_element /dev/st54spi
-    chmod 0660 /dev/st54spi
 
     # Stock wireless transmit control permissions.
     chown system system /sys/class/power_supply/wireless/device/tx_mode
@@ -39,7 +37,15 @@ service vendor.ctwo-speaker-calibration /vendor/bin/ctwo_speaker_calibration
 
 # Stock STFlashTool is a dummy that signals the NFC service to start;
 # the HAL manages any firmware update using the stock ST54L configuration.
-on property:ro.vendor.hw.nfc=ese_st && property:persist.vendor.radio.multisim.config=*
+on property:ro.vendor.hw.nfc=ese_st && property:ro.vendor.hw.felica=false && property:persist.vendor.radio.multisim.config=*
+    start vendor.stflashtool
+
+# Persistent properties are loaded by the platform post-fs-data action.
+on post-fs-data && property:ro.vendor.hw.felica=true && property:ro.vendor.hw.nfc=ese_st
+    setprop persist.vendor.nfc.st_nfc_felica_ese 1
+    setprop persist.vendor.nfc.config_file_name libnfc-nci-st-felica.conf
+
+on property:ro.vendor.hw.nfc=ese_st && property:ro.vendor.hw.felica=true && property:ro.persistent_properties.ready=true && property:persist.vendor.nfc.st_nfc_felica_ese=1 && property:persist.vendor.nfc.config_file_name=libnfc-nci-st-felica.conf && property:persist.vendor.radio.multisim.config=*
     start vendor.stflashtool
 
 # This stock dummy ignores -c; the HAL reads libnfc-hal-st.conf instead.
@@ -49,9 +55,48 @@ service vendor.stflashtool /vendor/bin/STFlashTool -P vendor.nfc.fw_status
     oneshot
     disabled
 
-# Load the factory capability after vendor modules and before Zygote starts.
-on post-fs-data
+# ueventd is already running. Load the hardware UTAG before servicemanager
+# can cache the device manifest. The module has no dependencies in STOCK17.
+on early-init
+    wait /dev/block/by-name/hw
+    insmod /vendor/lib/modules/utags.ko
+    exec_start vendor.ctwo-thales-select
+    mount none /vendor/etc/ctwo-thales/${ro.vendor.hw.felica} /vendor/etc/ctwo-thales/active bind
+    mount none /vendor/etc/ctwo-thales/active/manifest.xml /vendor/etc/vintf/manifest/ctwo_thales.xml bind
+    exec_start vendor.ctwo-thales-verify
+
+service vendor.ctwo-thales-select /vendor/bin/init.ctwo.euicc.sh --select-thales
+    user root
+    group root
+    disabled
+    oneshot
+    reboot_on_failure shutdown
+
+# Init continues after a failed mount. Verify both effective files before any
+# Android service can cache VINTF or initialize credential protectors.
+service vendor.ctwo-thales-verify /vendor/bin/init.ctwo.euicc.sh --verify-thales
+    user root
+    group root
+    disabled
+    oneshot
+    reboot_on_failure shutdown
+
+# Start the selected services after the common post-fs module load.
+on late-fs
+    exec_start vendor.ctwo-thales-start
+
+service vendor.ctwo-thales-start /vendor/bin/init.ctwo.euicc.sh --start-thales
+    user root
+    group root
+    disabled
+    oneshot
+    reboot_on_failure shutdown
+
+# Load the eUICC capability before its sysconfig mount.
+on late-fs
     exec_start vendor.ctwo-euicc
+
+on post-fs-data
     mount none /vendor/etc/ctwo-euicc/${ro.vendor.hw.esim}-${ro.mot.MepEnabled:-false} /odm/etc/sysconfig/sku_${ro.boot.product.hardware.sku} bind
 
 service vendor.ctwo-euicc /vendor/bin/init.ctwo.euicc.sh

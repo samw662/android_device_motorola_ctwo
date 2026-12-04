@@ -23,3 +23,6 @@ persist.vendor.ims.display_delay=40
 
 # Keep the stock Google Wi-Fi Calling activation exclusions by carrier ID.
 ro.gwfcactivation.disabled_carriers=1187,1779,2119,2120,10000,10013,10021,10022,2525,2526,2527,10029,2024,2025,2027,2028,2029,2031,2534,2538,2539,10012,10028,1492,28,1839
+
+# STOCK17 remote attestation endpoint; retain server-side provisioning checks.
+remote_provisioning.hostname=remoteprovisioning.googleapis.com

@@ -64,6 +64,24 @@ PRODUCT_COPY_FILES += \
     device/motorola/ctwo/init/init.ctwo.usb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.ctwo.usb.rc \
     device/motorola/ctwo/configs/usb/usb_compositions.conf:$(TARGET_COPY_OUT_VENDOR)/etc/usb_compositions.conf
 
+# Thales VINTF and feature XML share a single factory-selected mount.
+PRODUCT_PACKAGES += ctwo_thales_vintf ctwo_thales_permissions_link \
+    ctwo_nfc_config_link ctwo_nfc_st_config_link ctwo_nfc_felica_config_link
+PRODUCT_COPY_FILES += \
+    device/motorola/ctwo/configs/thales/manifest.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ctwo-thales/false/manifest.xml \
+    device/motorola/ctwo/configs/thales/permissions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ctwo-thales/false/permissions.xml \
+    device/motorola/ctwo/configs/thales/empty-manifest.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ctwo-thales/true/manifest.xml \
+    device/motorola/ctwo/configs/thales/../euicc/empty.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ctwo-thales/true/permissions.xml \
+    device/motorola/ctwo/configs/thales/empty-manifest.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ctwo-thales/active/manifest.xml \
+    device/motorola/ctwo/configs/thales/../euicc/empty.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ctwo-thales/active/permissions.xml
+
+# The Java OMAPI backend needs a resource overlay and a framework manifest.
+# Native OMAPI ships its own manifest and is selected by base_system.mk.
+ifneq ($(RELEASE_NATIVE_OMAPI),true)
+PRODUCT_PACKAGE_OVERLAYS += device/motorola/ctwo/resource-overlay/omapi
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += device/motorola/ctwo/resource-overlay/omapi
+endif
+
 # Device resource overlays
 PRODUCT_PACKAGES += \
     FrameworksResDevice \

@@ -116,6 +116,25 @@ vendor/lib64/soundfx/libspeakerbundle.so
 vendor/etc/display/qdcm_calib_data_mipi_mot_vid_csot_1220p_dsc_667_144hz.json
 vendor/etc/display/qdcm_merge_rules_mipi_mot_vid_csot_1220p_dsc_667_144hz.json
 
+# Thales eSE StrongBox and its OMAPI transport.
+vendor/bin/hw/android.hardware.security.keymint-service.strongbox-thales
+vendor/etc/init/android.hardware.security.keymint-service.strongbox-thales.rc
+vendor/lib64/libjc_keymint-thales.so
+vendor/lib64/libjc_keymint_transport-thales.so
+
+# Stock OMAPI access mappings for the native eSE clients.
+vendor/etc/hal_uuid_map_config.xml
+vendor/etc/hal_uuid_map_dne.xml
+vendor/etc/hal_uuid_map_dneu.xml
+vendor/etc/hal_uuid_map_ne.xml
+vendor/etc/hal_uuid_map_neu.xml
+
+# Thales credential Weaver and its OMAPI transport.
+vendor/bin/hw/android.hardware.weaver-service.thales
+vendor/etc/init/android.hardware.weaver-service.thales.rc
+vendor/lib64/ese_weaver_thales.so
+vendor/lib64/libjc_weaver_transport.so
+
 # Goodix fingerprint
 vendor/bin/hw/android.hardware.biometrics.fingerprint-service.goodix
 vendor/etc/init/fingerprint-goodix.rc
@@ -131,7 +150,8 @@ vendor/bin/hw/android.hardware.secure_element-service.qti
 vendor/etc/init/android.hardware.secure_element-service.qti.rc
 vendor/etc/init/nfc-service-st.rc
 vendor/etc/libnfc-hal-st.conf
-vendor/etc/libnfc-nci-st.conf
+vendor/etc/libnfc-nci-st.conf:vendor/etc/ctwo-thales/false/nfc.conf
+vendor/etc/libnfc-nci-st-felica.conf:vendor/etc/ctwo-thales/true/nfc.conf
 vendor/etc/st54l_conf_ds.txt
 vendor/etc/st54l_conf_ss.txt
 vendor/firmware/st21nfc_fw.bin

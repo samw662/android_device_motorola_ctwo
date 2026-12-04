@@ -18,3 +18,39 @@ cc_binary {
     shared_libs: ["libbase", "liblog"],
     cflags: ["-Wall", "-Wextra", "-Werror"],
 }
+
+prebuilt_etc {
+    name: "ctwo_thales_vintf",
+    vendor: true,
+    sub_dir: "vintf/manifest",
+    filename: "ctwo_thales.xml",
+    src: "configs/thales/manifest.xml",
+}
+
+install_symlink {
+    name: "ctwo_thales_permissions_link",
+    vendor: true,
+    installed_location: "etc/permissions/ctwo_thales.xml",
+    symlink_target: "../ctwo-thales/active/permissions.xml",
+}
+
+install_symlink {
+    name: "ctwo_nfc_config_link",
+    vendor: true,
+    installed_location: "etc/libnfc-nci.conf",
+    symlink_target: "ctwo-thales/active/nfc.conf",
+}
+
+install_symlink {
+    name: "ctwo_nfc_st_config_link",
+    vendor: true,
+    installed_location: "etc/libnfc-nci-st.conf",
+    symlink_target: "ctwo-thales/active/nfc.conf",
+}
+
+install_symlink {
+    name: "ctwo_nfc_felica_config_link",
+    vendor: true,
+    installed_location: "etc/libnfc-nci-st-felica.conf",
+    symlink_target: "ctwo-thales/true/nfc.conf",
+}
