@@ -23,6 +23,7 @@ on post-fs-data
     mkdir /data/vendor/gf_data 0770 system system
     mkdir /data/vendor/goodix 0770 system system
     mkdir /data/vendor/goodix/gf_data 0770 system system
+    mkdir /data/vendor/.fps 0770 system vendor_fingerp
     mkdir /mnt/vendor/persist/goodix 0770 system system
 
 # The shared post-fs-data action creates /data/vendor/audio. The audio HAL
