@@ -4,4 +4,12 @@
         <version>1</version>
         <fqname>INfc/default</fqname>
     </hal>
+    <!-- eSE (ST54 + Thales applet), served by android.hardware.secure_element-service.qti.
+         Stock declares it in vendor/etc/vintf/manifest_cliffs.xml. Without it SecureElementService
+         cannot see the eSE, the Thales StrongBox/Weaver fail, keystore2 never completes the shared
+         secret and gatekeeper rejects a newly set pattern/PIN. -->
+    <hal format="aidl">
+        <name>android.hardware.secure_element</name>
+        <fqname>ISecureElement/eSE1</fqname>
+    </hal>
 </manifest>

@@ -1,21 +1,6 @@
-<manifest version="1.0" type="device">
-    <hal format="aidl">
-        <name>android.hardware.security.keymint</name>
-        <version>3</version>
-        <fqname>IKeyMintDevice/strongbox</fqname>
-    </hal>
-    <hal format="aidl">
-        <name>android.hardware.security.keymint</name>
-        <version>3</version>
-        <fqname>IRemotelyProvisionedComponent/strongbox</fqname>
-    </hal>
-    <hal format="aidl">
-        <name>android.hardware.security.sharedsecret</name>
-        <fqname>ISharedSecret/strongbox</fqname>
-    </hal>
-    <hal format="aidl">
-        <name>android.hardware.weaver</name>
-        <version>2</version>
-        <fqname>IWeaver/default</fqname>
-    </hal>
-</manifest>
+<!-- Thales StrongBox and Weaver are disabled. The eSE applet answers 0x6700 to the javacard
+     KeyMint initialization; with ISharedSecret/strongbox declared keystore2 never completes the
+     shared secret negotiation and gatekeeper rejects every pattern/PIN. Once the applet works,
+     restore the StrongBox/Weaver HALs here and in permissions.xml, and the ctl.start calls in
+     init/init.ctwo.euicc.sh (--start-thales). -->
+<manifest version="1.0" type="device" />

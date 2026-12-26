@@ -26,7 +26,8 @@ BOARD_RECOVERYIMAGE_PARTITION_SIZE := 134217728
 # Stock boot AVB properties and vendor build metadata (A171SUVH.42-20-1).
 # These stock dates do not establish the security level of a source-built ROM.
 BOOT_SECURITY_PATCH := 2026-10-01
-VENDOR_SECURITY_PATCH := 2026-10-01
+# Match the stock 42-20-3 vendor security patch level.
+VENDOR_SECURITY_PATCH := 2026-12-01
 
 # Stock virtual A/B super metadata.
 BOARD_SUPER_PARTITION_SIZE := 26616004608
@@ -43,6 +44,8 @@ DEVICE_FRAMEWORK_MANIFEST_FILE += packages/apps/SecureElement/secure_element-ser
 endif
 
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/vintf/nfc_security_manifest.xml
+# Stock HALs registered by the blobs (Goodix fingerprint, IMS).
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/vintf/ctwo_stock_hals.xml
 
 # Stock ODM hardware SKU variants
 ODM_MANIFEST_SKUS += dne dneu ne neu

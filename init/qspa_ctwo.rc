@@ -1,0 +1,9 @@
+# Same as the stock system_ext/etc/qspa/qspa_default.rc.
+# Qualcomm Subsystem Partial Activation: ims.apk (VoLTE), QtiTelephony (call state to the audio
+# HAL through IQcRilAudio), qcrilmsgtunnel and atfwd declare requiredSystemProperty
+# ro.boot.vendor.qspa.modem=enabled, and com.qualcomm.location ro.boot.vendor.qspa.nav=enabled.
+# Without this PackageManager skips them: calls connect with no audio and no VoLTE.
+# It lives in system_ext because ro.boot.* (bootloader_prop) can only be set by init, not vendor_init.
+on init
+    setprop ro.boot.vendor.qspa.modem enabled
+    setprop ro.boot.vendor.qspa.nav enabled

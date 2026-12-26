@@ -1,0 +1,9 @@
+# Stock STFlashTool. Runs once at boot and sets vendor.nfc.fw_status; its completion triggers
+# the NFC HAL (nfc-service-st.rc). Rules taken from the stock vendor_sepolicy.cil.
+type stflashtool, domain;
+type stflashtool_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(stflashtool)
+
+set_prop(stflashtool, vendor_nfc_prop)
+get_prop(stflashtool, vendor_radio_prop)
+allow stflashtool nfc_device:chr_file rw_file_perms;

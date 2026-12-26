@@ -61,6 +61,9 @@ on early-init
     wait /dev/block/by-name/hw
     insmod /vendor/lib/modules/utags.ko
     exec_start vendor.ctwo-thales-select
+    # Stock SKU (dne/dneu/ne/neu) before servicemanager: loads /odm/etc/vintf/manifest_<sku>.xml
+    # (UWB, eSE) and /odm/etc/permissions/sku_*. init.ctwo.euicc.sh publishes ro.vendor.hw.product_sku.
+    setprop ro.boot.product.hardware.sku ${ro.vendor.hw.product_sku}
     mount none /vendor/etc/ctwo-thales/${ro.vendor.hw.felica} /vendor/etc/ctwo-thales/active bind
     mount none /vendor/etc/ctwo-thales/active/manifest.xml /vendor/etc/vintf/manifest/ctwo_thales.xml bind
     exec_start vendor.ctwo-thales-verify

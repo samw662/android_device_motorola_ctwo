@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/edge_title">
+
+    <Preference
+        android:key="edge_info"
+        android:selectable="false"
+        android:summary="@string/edge_info" />
+
+    <PreferenceCategory
+        android:key="cat_table"
+        android:title="@string/table_title">
+
+        <SwitchPreferenceCompat
+            android:key="table_enabled"
+            android:defaultValue="true"
+            android:title="@string/table_enabled_title"
+            android:summary="@string/table_enabled_summary" />
+
+        <SeekBarPreference
+            android:key="table_px"
+            android:defaultValue="40"
+            android:max="120"
+            android:dependency="table_enabled"
+            android:title="@string/width_title"
+            app:min="0"
+            app:showSeekBarValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="cat_held"
+        android:title="@string/held_title">
+
+        <SwitchPreferenceCompat
+            android:key="held_enabled"
+            android:defaultValue="false"
+            android:title="@string/held_enabled_title"
+            android:summary="@string/held_enabled_summary" />
+
+        <SeekBarPreference
+            android:key="held_px"
+            android:defaultValue="8"
+            android:max="120"
+            android:dependency="held_enabled"
+            android:title="@string/width_title"
+            app:min="0"
+            app:showSeekBarValue="true" />
+
+        <SeekBarPreference
+            android:key="held_delay_ms"
+            android:defaultValue="2000"
+            android:max="5000"
+            android:title="@string/delay_title"
+            android:summary="@string/delay_summary"
+            app:min="0"
+            app:seekBarIncrement="250"
+            app:showSeekBarValue="true" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

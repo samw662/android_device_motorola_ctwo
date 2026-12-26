@@ -5,3 +5,9 @@
 /mnt/vendor/persist/factory/audio(/audio\.cal)?      u:object_r:vendor_persist_audio_file:s0
 
 /vendor/etc/ctwo-thales/active -d u:object_r:vendor_ctwo_thales_mount_file:s0
+
+# NFC, UWB and fingerprint (stock labels)
+/vendor/bin/STFlashTool                                   u:object_r:stflashtool_exec:s0
+/vendor/bin/hw/android\.hardware\.qorvo\.uwb-service      u:object_r:hal_uwb_default_exec:s0
+/dev/uci                                                  u:object_r:uwb_device:s0
+/data/vendor/\.fps(/.*)?                                  u:object_r:fps_data_file:s0

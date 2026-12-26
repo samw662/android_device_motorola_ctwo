@@ -6,4 +6,8 @@
 <resources>
     <dimen name="rounded_corner_content_padding">27px</dimen>
     <dimen name="physical_power_button_center_screen_location_y">1130px</dimen>
+    <!-- Physical pixel size in microns (6.67", 1220x2712 = 446 ppi -> 57 um). With the AOSP
+         default of -1 the UDFPS icon padding is ~3114 px in a 228 px view and the icon is drawn
+         inverted and huge (a broken white square on the lock screen). -->
+    <item name="pixel_pitch" format="float" type="dimen">57.0</item>
 </resources>

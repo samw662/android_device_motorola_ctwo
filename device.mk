@@ -122,3 +122,25 @@ PRODUCT_COPY_FILES += \
 
 # Generated proprietary files
 $(call inherit-product, vendor/motorola/ctwo/ctwo-vendor.mk)
+
+# Use the USB compositions and IPA config supplied by this device.
+$(call soong_config_set,motorola_ctwo,device_configs,true)
+
+# Curved edge touch rejection (on a table / in the hand), Settings > Display
+PRODUCT_PACKAGES += EdgeTouch
+
+# Stock features in vendor/etc/permissions (without them Android disables NFC and fingerprint)
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml \
+    frameworks/native/data/etc/android.hardware.nfc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.nfc.xml \
+    frameworks/native/data/etc/android.hardware.nfc.hce.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.nfc.hce.xml \
+    frameworks/native/data/etc/android.hardware.nfc.hcef.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.nfc.hcef.xml \
+    frameworks/native/data/etc/android.hardware.nfc.uicc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.nfc.uicc.xml \
+    frameworks/native/data/etc/com.android.nfc_extras.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.android.nfc_extras.xml
+
+# Moto gestures (chop chop flashlight, lift/flip to silence, pocket)
+PRODUCT_PACKAGES += MotoActions
+
+# QSPA: enables the Qualcomm modem/IMS and location packages (see init/qspa_ctwo.rc).
+PRODUCT_COPY_FILES += \
+    device/motorola/ctwo/init/qspa_ctwo.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/qspa_ctwo.rc

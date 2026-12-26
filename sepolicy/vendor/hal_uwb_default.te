@@ -1,0 +1,13 @@
+# Stock Qorvo UWB HAL. Calibration in persist/uwb is READ-only: init.uwb.sh is not enabled
+# (it may rewrite those files with sed -i).
+type uwb_device, dev_type;
+
+allow hal_uwb_default uwb_device:chr_file rw_file_perms;
+allow hal_uwb_default vendor_q2spiuwb_device:chr_file rw_file_perms;
+allow hal_uwb_default vendor_uwb_data_file:dir rw_dir_perms;
+allow hal_uwb_default vendor_uwb_data_file:file create_file_perms;
+allow hal_uwb_default mnt_vendor_file:dir search;
+allow hal_uwb_default vendor_persist_uwb_file:dir r_dir_perms;
+allow hal_uwb_default vendor_persist_uwb_file:file r_file_perms;
+r_dir_file(hal_uwb_default, bt_firmware_file)
+wakelock_use(hal_uwb_default)

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Toques en bordes</string>
+    <string name="edge_title">Toques en los bordes curvos</string>
+    <string name="edge_summary">Ignorar toques que empiezan en los bordes curvos</string>
+    <string name="edge_info">Los toques que empiezan dentro de las franjas rojas se ignoran hasta levantar ese dedo. Los que empiezan más adentro funcionan siempre. El ancho es en píxeles de pantalla por lado.</string>
+    <string name="table_title">Apoyado (sobre la mesa)</string>
+    <string name="table_enabled_title">Zona muerta mayor al estar apoyado</string>
+    <string name="table_enabled_summary">Evita toques al levantarlo agarrándolo de los costados</string>
+    <string name="held_title">En la mano</string>
+    <string name="held_enabled_title">Zona muerta en la mano</string>
+    <string name="held_enabled_summary">Se aplica cuando ya salió de la mesa. Conviene angosta para las teclas de los bordes del teclado</string>
+    <string name="width_title">Ancho (px)</string>
+    <string name="delay_title">Espera al levantarlo (ms)</string>
+    <string name="delay_summary">Tiempo para acomodarlo en la mano antes de pasar al ancho de mano</string>
+</resources>

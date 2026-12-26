@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Edge touch</string>
+    <string name="edge_title">Curved edge touch</string>
+    <string name="edge_summary">Ignore touches that start on the curved edges</string>
+    <string name="edge_info">Touches that start inside the red strips are ignored until that finger lifts. Touches that start further in always work. Width is in screen pixels per side.</string>
+    <string name="table_title">Lying flat (on a table)</string>
+    <string name="table_enabled_title">Wider dead zone when lying flat</string>
+    <string name="table_enabled_summary">Avoids touches when picking the phone up by its sides</string>
+    <string name="held_title">In the hand</string>
+    <string name="held_enabled_title">Dead zone when held</string>
+    <string name="held_enabled_summary">Applied once the phone has left the table. Keep it narrow for keyboard edge keys</string>
+    <string name="width_title">Width (px)</string>
+    <string name="delay_title">Delay after pick up (ms)</string>
+    <string name="delay_summary">Time to settle in the hand before switching to the hand width</string>
+</resources>
