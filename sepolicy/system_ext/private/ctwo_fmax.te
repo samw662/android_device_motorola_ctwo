@@ -1,0 +1,2 @@
+system_internal_prop(ctwo_fmax_request_prop)
+set_prop(system_app, ctwo_fmax_request_prop)

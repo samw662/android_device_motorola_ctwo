@@ -77,6 +77,7 @@ PRODUCT_PACKAGES += EdgeTouch
 
 # Device initialization
 PRODUCT_PACKAGES += init.ctwo.rc init.ctwo.euicc.sh init.ctwo.cpufreq.sh
+PRODUCT_PACKAGES += ctwo-fmax ctwo-fmax-request.rc
 
 ifeq ($(TARGET_BUILD_VARIANT),userdebug)
 PRODUCT_PACKAGES += adb_root

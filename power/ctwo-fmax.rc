@@ -1,0 +1,23 @@
+service vendor.ctwo-fmax-0 /vendor/bin/ctwo-fmax 0
+    user root
+    group root
+    capabilities
+    disabled
+    oneshot
+    timeout_period 3
+
+service vendor.ctwo-fmax-1 /vendor/bin/ctwo-fmax 1
+    user root
+    group root
+    capabilities
+    disabled
+    oneshot
+    timeout_period 3
+
+service vendor.ctwo-fmax-2 /vendor/bin/ctwo-fmax 2
+    user root
+    group root
+    capabilities
+    disabled
+    oneshot
+    timeout_period 3

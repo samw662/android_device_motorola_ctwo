@@ -7,3 +7,4 @@ genfscon sysfs /devices/system/cpu/cpufreq/policy7/scaling_governor u:object_r:v
 recovery_only(`
     genfscon sysfs /devices/platform/soc/ae00000.qcom,mdss_mdp/backlight/panel0-backlight/max_brightness u:object_r:vendor_sysfs_ctwo_backlight_max:s0
 ')
+genfscon proc /sys/walt/sched_fmax_cap u:object_r:vendor_proc_ctwo_fmax:s0

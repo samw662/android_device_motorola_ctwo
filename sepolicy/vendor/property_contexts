@@ -8,3 +8,4 @@ ro.vendor.ctwo.thales.active u:object_r:vendor_ctwo_strongbox_start_prop:s0 exac
 vendor.ese.client.restart u:object_r:vendor_ctwo_ese_restart_prop:s0 exact int
 vendor.haptic.calibrate.done u:object_r:vendor_ctwo_haptic_calibration_prop:s0 exact int
 vendor.nfc.fw_status u:object_r:vendor_ctwo_nfc_fw_status_prop:s0 exact string
+vendor.ctwo.fmax.base u:object_r:vendor_ctwo_fmax_base_prop:s0 exact string

@@ -1,0 +1,9 @@
+type vendor_ctwo_fmax, domain;
+type vendor_ctwo_fmax_exec, exec_type, vendor_file_type, file_type;
+type vendor_proc_ctwo_fmax, fs_type, proc_type;
+vendor_internal_prop(vendor_ctwo_fmax_base_prop)
+
+init_daemon_domain(vendor_ctwo_fmax)
+set_prop(vendor_ctwo_fmax, vendor_ctwo_fmax_base_prop)
+allow vendor_ctwo_fmax vendor_sysfs_ctwo_governor:file { getattr open read };
+allow vendor_ctwo_fmax vendor_proc_ctwo_fmax:file { getattr open read write };

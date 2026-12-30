@@ -1,0 +1,12 @@
+# Advertise the request interface before system apps start.
+on init
+    setprop sys.ctwo.fmax 0
+
+on property:init.svc.vendor.ctwo-cpufreq=stopped && property:sys.ctwo.fmax=0
+    exec_start vendor.ctwo-fmax-0
+
+on property:init.svc.vendor.ctwo-cpufreq=stopped && property:sys.ctwo.fmax=1
+    exec_start vendor.ctwo-fmax-1
+
+on property:init.svc.vendor.ctwo-cpufreq=stopped && property:sys.ctwo.fmax=2
+    exec_start vendor.ctwo-fmax-2
