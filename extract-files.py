@@ -85,6 +85,11 @@ module = ExtractUtilsModule(
         'vendor/lib64/soundfx/libspeakerbundle.so': blob_fixup().replace_needed(
             'libsensorndkbridge.so', 'libsensorndkbridge_stock.so',
         ),
+        'vendor/etc/init/android.hardware.thermal-service.qti_ctwo.rc': blob_fixup().regex_replace(
+            r'(?m)^(service vendor\.thermal-hal /vendor/bin/hw/android\.hardware\.thermal-service\.qti)$',
+            r'\g<1>_ctwo',
+        ),
+        'vendor/etc/init/init_thermal-engine-v2.rc': blob_fixup().regex_replace('oem_2907', 'vendor_thermal'),
         'vendor/etc/init/nfc-service-st.rc': blob_fixup()
             .regex_replace(
                 r'(?m)^(on property:init\.svc\.vendor\.stflashtool=stopped)'

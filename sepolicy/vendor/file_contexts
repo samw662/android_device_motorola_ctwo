@@ -1,4 +1,6 @@
 /vendor/bin/ctwo_speaker_calibration                 u:object_r:ctwo_speaker_calibration_exec:s0
+/vendor/bin/hw/com\.motorola\.thermalstatus@service          u:object_r:hal_thermalstatus_default_exec:s0
+/vendor/bin/hw/android\.hardware\.thermal-service\.qti_ctwo   u:object_r:hal_thermal_default_exec:s0
 /vendor/bin/init\.ctwo\.euicc\.sh                   u:object_r:vendor_init_hw_exec:s0
 /vendor/bin/init\.ctwo\.cpufreq\.sh                 u:object_r:vendor_ctwo_cpufreq_exec:s0
 /(odm|vendor/odm)/etc/sysconfig/sku_(dne|dneu|ne|neu) u:object_r:vendor_file:s0

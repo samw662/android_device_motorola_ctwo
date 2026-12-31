@@ -243,7 +243,17 @@ vendor/lib64/motorola.hardware.sensors-V1-ndk_platform.so
 vendor/lib64/panel_als_comp_filter_ctwo.so
 vendor/lib64/sensors.moto.so
 
-# CTWO stock thermal policy
+# CTWO stock thermal policy. The stock HAL reads skin1; the source HAL expects sys-therm-4,
+# which this device does not have.
+vendor/bin/hw/android.hardware.thermal-service.qti:vendor/bin/hw/android.hardware.thermal-service.qti_ctwo
+vendor/bin/hw/com.motorola.thermalstatus@service
+vendor/bin/thermal-engine-v2
+vendor/etc/init/android.hardware.thermal-service.qti.rc:vendor/etc/init/android.hardware.thermal-service.qti_ctwo.rc
+vendor/etc/init/init.thermalstatus.rc
+vendor/etc/init/init_thermal-engine-v2.rc
+vendor/etc/vintf/manifest/android.hardware.thermal-service.qti.xml:vendor/etc/vintf/manifest/android.hardware.thermal-service.qti_ctwo.xml
+vendor/etc/vintf/manifest/com.motorola.thermalstatus.xml
+vendor/lib64/com.motorola.thermalstatus-V1-ndk_platform.so
 vendor/etc/thermal-engine-ctwo-camera.conf
 vendor/etc/thermal-engine-ctwo-fact.conf
 vendor/etc/thermal-engine-ctwo-fastc.conf
