@@ -66,11 +66,6 @@ module = ExtractUtilsModule(
         ).replace_needed(
             'libjc_keymint_transport-thales.so', 'libjc_keymint_transport-thales_ctwo.so',
         ),
-        'vendor/lib64/vendor.qti.hardware.vibrator.impl.so': blob_fixup().replace_needed(
-            'libqtivibratoreffect.so', 'libqtivibratoreffect_ctwo.so',
-        ).replace_needed(
-            'libqtivibratoreffectoffload.so', 'libqtivibratoreffectoffload_ctwo.so',
-        ),
         # Match the camera dependency closure to the Allocator V2 client used by libui.
         (
             'vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_ov50h_eeprom.so',

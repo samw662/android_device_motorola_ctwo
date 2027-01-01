@@ -207,16 +207,6 @@ vendor/lib64/vendor.qti.hardware.btconfigstore@1.0.so:vendor/lib64/vendor.qti.ha
 vendor/lib64/vendor.qti.hardware.btconfigstore@2.0.so:vendor/lib64/vendor.qti.hardware.btconfigstore@2.0_ctwo.so;FIX_SONAME|42cffee0d42aa06c2020648eb706f59af3dd3042|1e72b087af387214b9c7a9658a3c07c2c14aab15
 vendor/lib64/vendor.qti.hardware.fm@1.0.so
 
-# Qualcomm AIDL vibrator with the CTWO RichTap implementation
-vendor/bin/hw/vendor.qti.hardware.vibrator.service:vendor/bin/hw/vendor.qti.hardware.vibrator.service_ctwo|0d69253e64f7faef9c80584d27e455d140cf0b71
-vendor/etc/vintf/manifest/vendor.qti.hardware.vibrator.service.xml:vendor/etc/vintf/manifest/vendor.qti.hardware.vibrator.service_ctwo.xml|1b2536fb77244fbd1b87826229ca1ee72286aa47
-vendor/lib64/libaacvibrator.so
-vendor/lib64/libqtivibratoreffect.so:vendor/lib64/libqtivibratoreffect_ctwo.so;FIX_SONAME|6a82ce5a1e9aa091cda91f391f261ddb6d8dd243|619ef3a862f02b923ac90dcbdec4037409af8d4d
-vendor/lib64/libqtivibratoreffectoffload.so:vendor/lib64/libqtivibratoreffectoffload_ctwo.so;FIX_SONAME|a8bf1ba510c8c7daab19cf1fd1f99a578d7da826|6e87e1a4ebc67c5058e786806b1c62dfb6df1198
-vendor/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk_platform.so
-vendor/lib64/vendor.qti.hardware.vibrator.impl.so|60eba442e306569864f0c24391f3c2624c1da8d8|2fb6a5fbd15169c0260241f715672b9a52b08224
-odm/etc/aac_richtap.config
-
 # UWB
 vendor/bin/hw/android.hardware.qorvo.uwb-service
 vendor/etc/uwb/configuration.conf

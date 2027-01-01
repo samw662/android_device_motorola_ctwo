@@ -11,7 +11,7 @@
 /vendor/bin/STFlashTool                               u:object_r:ctwo_stflashtool_exec:s0
 /vendor/bin/hw/android\.hardware\.security\.keymint-service\.strongbox-thales_ctwo u:object_r:vendor_hal_keymint_strongbox_exec:s0
 /vendor/bin/hw/android\.hardware\.qorvo\.uwb-service   u:object_r:hal_uwb_default_exec:s0
-/vendor/bin/hw/vendor\.qti\.hardware\.vibrator\.service_ctwo u:object_r:hal_vibrator_default_exec:s0
+/vendor/bin/hw/android\.hardware\.vibrator-service\.ctwo u:object_r:hal_vibrator_default_exec:s0
 /dev/uci                                             u:object_r:ctwo_uwb_uci_device:s0
 /data/vendor/\.fps(/.*)?                              u:object_r:fps_data_file:s0
 

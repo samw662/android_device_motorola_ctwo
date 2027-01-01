@@ -78,13 +78,6 @@ service vendor.bluetooth-1-1-qti /vendor/bin/hw/android.hardware.bluetooth@1.1-s
     group bluetooth system wakelock vendor_qti_diag net_raw vendor_ssgtzd diag
     capabilities BLOCK_SUSPEND NET_ADMIN
 
-service vendor.qti.vibrator /vendor/bin/hw/vendor.qti.hardware.vibrator.service_ctwo
-    class hal
-    user system
-    group system input
-    setenv RICHTAP_DEVICE_PATH /dev/qcom_haptic
-    setenv ENV_RICHTAP_CONFIG_PATH /odm/etc/aac_richtap.config
-
 on property:sys.boot_completed=1
     setprop vendor.haptic.calibrate.done 1
     start vendor.ctwo-cpufreq
