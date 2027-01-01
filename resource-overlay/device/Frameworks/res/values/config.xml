@@ -4,6 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Go straight to the target brightness on wake instead of ramping up from 0 (1.4 s). -->
+    <bool name="config_skipScreenOnBrightnessRamp">true</bool>
+
     <bool name="config_showNavigationBar">true</bool>
     <!-- Stock CTWO QCRIL handles physical SIM insertion and removal. -->
     <bool name="config_hotswapCapable">true</bool>
