@@ -1,0 +1,26 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "fingerprint.goodix.ctwo",
+    vendor: true,
+    relative_install_path: "hw",
+    srcs: [
+        "Module.cpp",
+        "Panel.cpp",
+        "Touch.cpp",
+    ],
+    header_libs: ["libhardware_headers"],
+    shared_libs: [
+        "libbase",
+        "libbinder_ndk",
+        "libdl",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}

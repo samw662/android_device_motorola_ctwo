@@ -17,6 +17,7 @@ ro.camera.disableHeicUltraHDR=true
 
 # Fingerprint
 ro.hardware.fingerprint=goodix
+ro.hardware.fingerprint.goodix=ctwo
 
 # Composer controls the panel backlight.
 vendor.light.backlight.disable=true

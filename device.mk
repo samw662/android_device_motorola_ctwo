@@ -203,6 +203,10 @@ PRODUCT_COPY_FILES += \
 $(foreach feature,concurrent flash-autofocus front full raw,\
     $(eval PRODUCT_COPY_FILES += frameworks/native/data/etc/android.hardware.camera.$(feature).xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.$(feature).xml))
 
+# Lights the optical fingerprint sensor before the Goodix library captures.
+PRODUCT_PACKAGES += \
+    fingerprint.goodix.ctwo
+
 # Goodix fingerprint touch events
 PRODUCT_COPY_FILES += \
     device/motorola/ctwo/keylayout/goodix_ts.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/goodix_ts.kl
