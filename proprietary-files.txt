@@ -202,7 +202,6 @@ vendor/lib64/hw/android.hardware.bluetooth@1.1-impl-qti.so
 vendor/lib64/hw/vendor.qti.hardware.bttpi-impl.so
 vendor/lib64/libbtnv.so
 vendor/lib64/libsoc_helper.so
-vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so
 vendor/lib64/vendor.qti.hardware.btconfigstore@1.0.so:vendor/lib64/vendor.qti.hardware.btconfigstore@1.0_ctwo.so;FIX_SONAME|4ef35cbbdac16cdbe3ce4322be61ce6e10ebbc6c|9a67b7b2123a4bd3d1db1eb068479d27e97c0d1f
 vendor/lib64/vendor.qti.hardware.btconfigstore@2.0.so:vendor/lib64/vendor.qti.hardware.btconfigstore@2.0_ctwo.so;FIX_SONAME|42cffee0d42aa06c2020648eb706f59af3dd3042|1e72b087af387214b9c7a9658a3c07c2c14aab15
 vendor/lib64/vendor.qti.hardware.fm@1.0.so
