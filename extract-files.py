@@ -42,6 +42,10 @@ module = ExtractUtilsModule(
         'vendor/etc/init/init_thermal-engine-v2.rc': blob_fixup().regex_replace(
             'oem_2907', 'vendor_thermal',
         ),
+        # Log errors only; the stock level writes every NFC frame to the log.
+        ('vendor/etc/libnfc-hal-st-uicc.conf', 'vendor/etc/libnfc-hal-st.conf'): blob_fixup().regex_replace(
+            r'(?m)^STNFC_HAL_LOGLEVEL=0x13$', 'STNFC_HAL_LOGLEVEL=0x11',
+        ),
         # Private stock linker names keep source and stock install targets distinct.
         'vendor/bin/hw/android.hardware.biometrics.fingerprint-service.goodix': blob_fixup().replace_needed(
             'android.hardware.biometrics.common.util.so', 'android.hardware.biometrics.common.util_ctwo.so',
