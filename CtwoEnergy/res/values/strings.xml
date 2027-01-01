@@ -1,0 +1,28 @@
+<resources>
+    <string name="profile">Energy profile</string>
+    <string name="tile">Energy</string>
+    <string name="summary">Normal, Smart Saver or Extreme Saver</string>
+    <string name="normal">Normal</string>
+    <string name="smart">Smart Saver</string>
+    <string name="extreme">Extreme Saver</string>
+    <string name="failed">Could not change Battery Saver. Try again.</string>
+    <string name="back">Back</string>
+    <string name="schedule">Automatic activation</string>
+    <string name="battery">By battery level</string>
+    <string name="threshold">Turn on at</string>
+    <string name="at_level">Turn on at %1$d%%  ›</string>
+    <string name="schedule_detail">%1$s will turn on when the battery reaches this level.</string>
+    <string name="schedule_off">Choose when to enable the last saver you used.</string>
+    <string name="tile_help">Tap Energy in Quick Settings to cycle profiles. Touch and hold to open this screen.</string>
+    <string name="plugged">A profile selected while charging continues when unplugged.</string>
+    <string name="on_battery">Saver profiles use Android Battery Saver. CPU limits depend on WALT availability.</string>
+    <string name="normal_detail">Use the original CPU settings.</string>
+    <string name="smart_detail">Moderate CPU limits on the two faster clusters. Up to 60 Hz. On battery, brightness scaled to 85%.</string>
+    <string name="extreme_detail">Lower CPU limits on all three clusters. Up to 60 Hz. On battery, brightness scaled to 65%.</string>
+    <string name="rest_cpu">Screen-off CPU limits</string>
+    <string name="rest_detail">In Normal, reduce CPU limits after 15 seconds with the screen off and charger disconnected. Paused during calls.</string>
+    <string name="on_battery_display">Saver profiles use Android Battery Saver.</string>
+    <string name="normal_detail_display">Keep your display preferences.</string>
+    <string name="smart_detail_display">Up to 60 Hz. On battery, brightness scaled to 85%.</string>
+    <string name="extreme_detail_display">Up to 60 Hz. On battery, brightness scaled to 65%.</string>
+</resources>

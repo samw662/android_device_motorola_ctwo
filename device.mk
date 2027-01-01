@@ -82,6 +82,9 @@ PRODUCT_COPY_FILES += \
 # Curved edge touch rejection
 PRODUCT_PACKAGES += EdgeTouch
 
+# Battery profiles and Quick Settings
+PRODUCT_PACKAGES += CtwoEnergy
+
 # Device initialization
 PRODUCT_PACKAGES += init.ctwo.rc init.ctwo.euicc.sh init.ctwo.cpufreq.sh
 

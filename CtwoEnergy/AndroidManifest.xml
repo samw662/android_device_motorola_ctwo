@@ -1,0 +1,28 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.lineageos.ctwo.energy" android:sharedUserId="android.uid.system">
+    <uses-permission android:name="android.permission.DEVICE_POWER"/>
+    <uses-permission android:name="android.permission.RESTRICT_DISPLAY_MODES"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.STATUS_BAR"/>
+    <application android:name=".Energy" android:label="@string/profile" android:icon="@drawable/ic_energy"
+        android:directBootAware="true" android:persistent="true" android:allowBackup="false">
+        <activity android:name=".Profiles" android:exported="true" android:theme="@android:style/Theme.DeviceDefault.DayNight"
+            android:label="@string/profile">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="com.android.settings.category" android:value="com.android.settings.category.ia.battery"/>
+            <meta-data android:name="com.android.settings.summary" android:resource="@string/summary"/>
+            <meta-data android:name="com.android.settings.order" android:value="-5"/>
+        </activity>
+        <service android:name=".EnergyTile" android:exported="true" android:label="@string/tile"
+            android:icon="@drawable/ic_energy" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE"/></intent-filter>
+        </service>
+    </application>
+</manifest>

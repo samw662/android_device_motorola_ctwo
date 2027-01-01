@@ -1,0 +1,8 @@
+android_app {
+    name: "CtwoEnergy",
+    srcs: ["src/**/*.java"],
+    certificate: "platform",
+    platform_apis: true,
+    system_ext_specific: true,
+    optimize: { enabled: false },
+}

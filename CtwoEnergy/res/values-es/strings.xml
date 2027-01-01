@@ -1,0 +1,28 @@
+<resources>
+    <string name="profile">Perfil de energía</string>
+    <string name="tile">Energía</string>
+    <string name="summary">Normal, ahorro inteligente o ahorro extremo</string>
+    <string name="normal">Normal</string>
+    <string name="smart">Ahorro inteligente</string>
+    <string name="extreme">Ahorro extremo</string>
+    <string name="failed">No se pudo cambiar el ahorro. Volvé a intentarlo.</string>
+    <string name="back">Atrás</string>
+    <string name="schedule">Activación automática</string>
+    <string name="battery">Según la batería</string>
+    <string name="threshold">Activar al llegar a</string>
+    <string name="at_level">Activar al llegar a %1$d %%  ›</string>
+    <string name="schedule_detail">Se activará %1$s cuando la batería llegue a este nivel.</string>
+    <string name="schedule_off">Elegí cuándo activar el último perfil de ahorro usado.</string>
+    <string name="tile_help">Tocá Energía en los ajustes rápidos para cambiar de perfil. Mantené pulsado para volver acá.</string>
+    <string name="plugged">El perfil elegido durante la carga continúa al desconectar el cargador.</string>
+    <string name="on_battery">Los perfiles de ahorro usan el ahorro de Android. Los límites de CPU dependen de WALT.</string>
+    <string name="normal_detail">Usar la configuración original de CPU.</string>
+    <string name="smart_detail">Límites moderados en los dos grupos de CPU más rápidos. Máximo de 60 Hz. Con batería, brillo al 85 %.</string>
+    <string name="extreme_detail">Límites más bajos en los tres grupos de CPU. Máximo de 60 Hz. Con batería, brillo al 65 %.</string>
+    <string name="rest_cpu">CPU en reposo</string>
+    <string name="rest_detail">En Normal y sin cargador, modera la CPU tras 15 segundos con la pantalla apagada. Se pausa durante llamadas.</string>
+    <string name="on_battery_display">Los perfiles de ahorro usan el ahorro de Android.</string>
+    <string name="normal_detail_display">Mantener las preferencias de pantalla.</string>
+    <string name="smart_detail_display">Máximo de 60 Hz. Con batería, brillo al 85 %.</string>
+    <string name="extreme_detail_display">Máximo de 60 Hz. Con batería, brillo al 65 %.</string>
+</resources>
