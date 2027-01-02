@@ -220,3 +220,7 @@ $(call inherit-product, vendor/motorola/ctwo/ctwo-vendor.mk)
 # Use the stock CTWO policy as the engine fallback; stock generic policy is empty.
 PRODUCT_COPY_FILES += \
     vendor/motorola/ctwo/proprietary/vendor/etc/thermal-engine-ctwo.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf
+
+# Charge limit
+PRODUCT_PACKAGES += \
+    vendor.lineage.health-service.ctwo

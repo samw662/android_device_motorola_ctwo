@@ -1,0 +1,2 @@
+# Charge limits of Motorola's module, /sys/module/qpnp_adaptive_charge/parameters
+type vendor_sysfs_adaptive_charge, fs_type, sysfs_type;

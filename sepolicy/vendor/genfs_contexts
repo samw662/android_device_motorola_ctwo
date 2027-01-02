@@ -9,3 +9,6 @@ genfscon sysfs /devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:qco
 recovery_only(`
     genfscon sysfs /devices/platform/soc/ae00000.qcom,mdss_mdp/backlight/panel0-backlight/max_brightness u:object_r:vendor_sysfs_ctwo_backlight_max:s0
 ')
+
+# Charge limit
+genfscon sysfs /module/qpnp_adaptive_charge/parameters u:object_r:vendor_sysfs_adaptive_charge:s0
